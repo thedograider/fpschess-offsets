@@ -1,0 +1,35 @@
+{
+  "image": "FPSChess-Win64-Shipping.exe",
+  "image_base": 5368709120,
+  "globals": {
+    "GUObjectArray": {
+      "rva": 75435288,
+      "evidence": [
+        "config keys at gc.MaxObjectsInGame=0x37ADB58, gc.MaxObjectsNotConsideredByGC=0x37ADAA8, gc.SizeOfPermanentObjectPool=0x37ADAE8",
+        "UObjectBaseInit at rva 0x136C1B0-0x136C355 references all three",
+        "rva 0x136C303  lea rcx, [rip + 0x3484a0e]   (this for the following call)",
+        "call at rva 0x136C32E takes MaxUObjects/MaxNotConsideredByGC from the slots the three config reads filled"
+      ],
+      "notes": []
+    },
+    "FNamePool": {
+      "rva": 75335552,
+      "evidence": [
+        "FNamePool ctor at rva 0x118E330-0x1191275 references 5 hardcoded names (table stride 0x10)",
+        "table entries 0x377B668='ByteProperty', 0x377B678='IntProperty', 0x377B688='BoolProperty', 0x377B698='FloatProperty', 0x377B6A8='ObjectProperty'",
+        "20 direct call sites reach the ctor",
+        "20 of 20 resolvable call sites pass this = rva 0x47D8780"
+      ],
+      "notes": [
+        "init guard byte at rva 0x47C5124 (19 sites) - nonzero once the pool is constructed, so it doubles as a readiness check"
+      ]
+    },
+    "GEngine": {
+      "rva": null,
+      "evidence": [],
+      "notes": [
+        "config key 'GameEngineClass' not present as a UTF-16 literal"
+      ]
+    }
+  }
+}

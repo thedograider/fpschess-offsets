@@ -1,0 +1,6795 @@
+{
+  "module": "FPSChess-Win64-Shipping.exe",
+  "module_size": 81391616,
+  "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\FPS Chess\\FPSChess\\Binaries\\Win64\\FPSChess-Win64-Shipping.exe",
+  "gnames_rva": 75335552,
+  "gobjects_rva": 75435288,
+  "engine_layout": {
+    "UObject.ClassPrivate": 16,
+    "UObject.NamePrivate": 24,
+    "UObject.OuterPrivate": 32,
+    "UObject.InternalIndex": 12,
+    "UStruct.SuperStruct": 64,
+    "UStruct.Children": 72,
+    "UStruct.ChildProperties": 80,
+    "UStruct.PropertiesSize": 88,
+    "UStruct.MinAlignment": 92,
+    "FField.Next": 32,
+    "FField.NamePrivate": 40,
+    "FProperty.ArrayDim": 56,
+    "FProperty.ElementSize": 60,
+    "FProperty.Offset_Internal": 76
+  },
+  "layout_evidence": [
+    "probe classes: Actor, Pawn, SceneComponent, PlayerController, Character",
+    "chain candidates must avoid the 26063 known UObjects, so a UField chain cannot pass as a property chain",
+    "ChildProperties=0x50 FField.Next=0x20 FField.NamePrivate=0x28  198 properties total (Actor=75, Pawn=14, SceneComponent=24, PlayerController=47, Character=38)",
+    "first properties: Actor.PrimaryActorTick, Pawn.bUseControllerRotationPitch, SceneComponent.PhysicsVolume, PlayerController.Player, Character.Mesh",
+    "PropertiesSize=0x58 Offset_Internal=0x4C  198/198 property offsets in bounds, 147 distinct (Actor=0x220, Pawn=0x280, SceneComponent=0x200, PlayerController=0x570, Character=0x4C0)",
+    "ArrayDim=0x38 ElementSize=0x3C  offset+size*dim stayed inside PropertiesSize for all 198 properties",
+    "SuperStruct=0x40  Actor -> Object, Pawn -> Actor, SceneComponent -> ActorComponent, PlayerController -> Controller, Character -> Pawn",
+    "Children=0x48  Actor -> Function, Pawn -> Function, SceneComponent -> Function, PlayerController -> Function, Character -> Function"
+  ],
+  "classes": {
+    "Object": {
+      "properties_size": 40,
+      "super": null,
+      "properties": []
+    },
+    "Actor": {
+      "properties_size": 544,
+      "super": "Object",
+      "properties": [
+        {
+          "name": "PrimaryActorTick",
+          "offset": 40,
+          "element_size": 48,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "bNetTemporary",
+          "offset": 88,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bNetStartup",
+          "offset": 88,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bOnlyRelevantToOwner",
+          "offset": 88,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAlwaysRelevant",
+          "offset": 88,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bReplicateMovement",
+          "offset": 88,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bHidden",
+          "offset": 88,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bTearOff",
+          "offset": 88,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bExchangedRoles",
+          "offset": 88,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bNetLoadOnClient",
+          "offset": 89,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bNetUseOwnerRelevancy",
+          "offset": 89,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bRelevantForNetworkReplays",
+          "offset": 89,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bRelevantForLevelBounds",
+          "offset": 89,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bReplayRewindable",
+          "offset": 89,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAllowTickBeforeBeginPlay",
+          "offset": 89,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAutoDestroyWhenFinished",
+          "offset": 89,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bCanBeDamaged",
+          "offset": 89,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bBlockInput",
+          "offset": 90,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bCollideWhenPlacing",
+          "offset": 90,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bFindCameraComponentWhenViewTarget",
+          "offset": 90,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bGenerateOverlapEventsDuringLevelStreaming",
+          "offset": 90,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bIgnoresOriginShifting",
+          "offset": 90,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableAutoLODGeneration",
+          "offset": 90,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bIsEditorOnlyActor",
+          "offset": 90,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bActorSeamlessTraveled",
+          "offset": 90,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bReplicates",
+          "offset": 91,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bCanBeInCluster",
+          "offset": 91,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAllowReceiveTickEventOnDedicatedServer",
+          "offset": 91,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bActorEnableCollision",
+          "offset": 92,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bActorIsBeingDestroyed",
+          "offset": 92,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "UpdateOverlapsMethodDuringLevelStreaming",
+          "offset": 93,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "EnumProperty"
+        },
+        {
+          "name": "DefaultUpdateOverlapsMethodDuringLevelStreaming",
+          "offset": 94,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "EnumProperty"
+        },
+        {
+          "name": "RemoteRole",
+          "offset": 95,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "ReplicatedMovement",
+          "offset": 96,
+          "element_size": 52,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "InitialLifeSpan",
+          "offset": 148,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "CustomTimeDilation",
+          "offset": 152,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "AttachmentReplication",
+          "offset": 160,
+          "element_size": 64,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "Owner",
+          "offset": 224,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "NetDriverName",
+          "offset": 232,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "NameProperty"
+        },
+        {
+          "name": "Role",
+          "offset": 240,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "NetDormancy",
+          "offset": 241,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "SpawnCollisionHandlingMethod",
+          "offset": 242,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "EnumProperty"
+        },
+        {
+          "name": "AutoReceiveInput",
+          "offset": 243,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "InputPriority",
+          "offset": 244,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "InputComponent",
+          "offset": 248,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "NetCullDistanceSquared",
+          "offset": 256,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetTag",
+          "offset": 260,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "NetUpdateFrequency",
+          "offset": 264,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MinNetUpdateFrequency",
+          "offset": 268,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetPriority",
+          "offset": 272,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Instigator",
+          "offset": 280,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Children",
+          "offset": 288,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "RootComponent",
+          "offset": 304,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ControllingMatineeActors",
+          "offset": 312,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "Layers",
+          "offset": 336,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ParentComponent",
+          "offset": 352,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "WeakObjectProperty"
+        },
+        {
+          "name": "Tags",
+          "offset": 368,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "OnTakeAnyDamage",
+          "offset": 384,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnTakePointDamage",
+          "offset": 385,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnTakeRadialDamage",
+          "offset": 386,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnActorBeginOverlap",
+          "offset": 387,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnActorEndOverlap",
+          "offset": 388,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnBeginCursorOver",
+          "offset": 389,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnEndCursorOver",
+          "offset": 390,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnClicked",
+          "offset": 391,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnReleased",
+          "offset": 392,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnInputTouchBegin",
+          "offset": 393,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnInputTouchEnd",
+          "offset": 394,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnInputTouchEnter",
+          "offset": 395,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnInputTouchLeave",
+          "offset": 396,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnActorHit",
+          "offset": 397,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnDestroyed",
+          "offset": 398,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "OnEndPlay",
+          "offset": 399,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        {
+          "name": "InstanceComponents",
+          "offset": 496,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "BlueprintCreatedComponents",
+          "offset": 512,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        }
+      ]
+    },
+    "Pawn": {
+      "properties_size": 640,
+      "super": "Actor",
+      "properties": [
+        {
+          "name": "bUseControllerRotationPitch",
+          "offset": 552,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseControllerRotationYaw",
+          "offset": 552,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseControllerRotationRoll",
+          "offset": 552,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bCanAffectNavigationGeneration",
+          "offset": 552,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "BaseEyeHeight",
+          "offset": 556,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "AutoPossessPlayer",
+          "offset": 560,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "AutoPossessAI",
+          "offset": 561,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "EnumProperty"
+        },
+        {
+          "name": "RemoteViewPitch",
+          "offset": 562,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "AIControllerClass",
+          "offset": 568,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "PlayerState",
+          "offset": 576,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "LastHitBy",
+          "offset": 592,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Controller",
+          "offset": 600,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ControlInputVector",
+          "offset": 612,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LastControlInputVector",
+          "offset": 624,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        }
+      ]
+    },
+    "Character": {
+      "properties_size": 1216,
+      "super": "Pawn",
+      "properties": [
+        {
+          "name": "Mesh",
+          "offset": 640,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "CharacterMovement",
+          "offset": 648,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "CapsuleComponent",
+          "offset": 656,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "BasedMovement",
+          "offset": 664,
+          "element_size": 48,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ReplicatedBasedMovement",
+          "offset": 712,
+          "element_size": 48,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "AnimRootMotionTranslationScale",
+          "offset": 760,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BaseTranslationOffset",
+          "offset": 764,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "BaseRotationOffset",
+          "offset": 784,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ReplicatedServerLastTransformUpdateTimeStamp",
+          "offset": 800,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ReplayLastTransformUpdateTimeStamp",
+          "offset": 804,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ReplicatedMovementMode",
+          "offset": 808,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "bInBaseReplication",
+          "offset": 809,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "CrouchedEyeHeight",
+          "offset": 812,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "bIsCrouched",
+          "offset": 816,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bProxyIsJumpForceApplied",
+          "offset": 816,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bPressedJump",
+          "offset": 816,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bClientUpdating",
+          "offset": 816,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bClientWasFalling",
+          "offset": 816,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bClientResimulateRootMotion",
+          "offset": 816,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bClientResimulateRootMotionSources",
+          "offset": 816,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bSimGravityDisabled",
+          "offset": 816,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bClientCheckEncroachmentOnNetUpdate",
+          "offset": 817,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bServerMoveIgnoreRootMotion",
+          "offset": 817,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bWasJumping",
+          "offset": 817,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "JumpKeyHoldTime",
+          "offset": 820,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "JumpForceTimeRemaining",
+          "offset": 824,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ProxyJumpForceStartedTime",
+          "offset": 828,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "JumpMaxHoldTime",
+          "offset": 832,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "JumpMaxCount",
+          "offset": 836,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "JumpCurrentCount",
+          "offset": 840,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "JumpCurrentCountPreJump",
+          "offset": 844,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "OnReachedJumpApex",
+          "offset": 856,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        {
+          "name": "MovementModeChangedDelegate",
+          "offset": 888,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        {
+          "name": "OnCharacterMovementUpdated",
+          "offset": 904,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        {
+          "name": "SavedRootMotion",
+          "offset": 920,
+          "element_size": 56,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ClientRootMotionParams",
+          "offset": 976,
+          "element_size": 64,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "RootMotionRepMoves",
+          "offset": 1040,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "RepRootMotion",
+          "offset": 1056,
+          "element_size": 152,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        }
+      ]
+    },
+    "Controller": {
+      "properties_size": 664,
+      "super": "Actor",
+      "properties": [
+        {
+          "name": "PlayerState",
+          "offset": 552,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "OnInstigatedAnyDamage",
+          "offset": 568,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        {
+          "name": "StateName",
+          "offset": 584,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "NameProperty"
+        },
+        {
+          "name": "Pawn",
+          "offset": 592,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Character",
+          "offset": 608,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "TransformComponent",
+          "offset": 616,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ControlRotation",
+          "offset": 648,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "bAttachToPawn",
+          "offset": 660,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        }
+      ]
+    },
+    "PlayerController": {
+      "properties_size": 1392,
+      "super": "Controller",
+      "properties": [
+        {
+          "name": "Player",
+          "offset": 664,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AcknowledgedPawn",
+          "offset": 672,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ControllingDirTrackInst",
+          "offset": 680,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "MyHUD",
+          "offset": 688,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PlayerCameraManager",
+          "offset": 696,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PlayerCameraManagerClass",
+          "offset": 704,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "bAutoManageActiveCameraTarget",
+          "offset": 712,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "TargetViewRotation",
+          "offset": 716,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "SmoothTargetViewRotationSpeed",
+          "offset": 740,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "HiddenActors",
+          "offset": 752,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "HiddenPrimitiveComponents",
+          "offset": 768,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "LastSpectatorStateSynchTime",
+          "offset": 788,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "LastSpectatorSyncLocation",
+          "offset": 792,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LastSpectatorSyncRotation",
+          "offset": 804,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ClientCap",
+          "offset": 816,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "CheatManager",
+          "offset": 824,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "CheatClass",
+          "offset": 832,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "PlayerInput",
+          "offset": 840,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ActiveForceFeedbackEffects",
+          "offset": 848,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "bPlayerIsWaiting",
+          "offset": 976,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "NetPlayerIndex",
+          "offset": 980,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "PendingSwapConnection",
+          "offset": 1040,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "NetConnection",
+          "offset": 1048,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "InputYawScale",
+          "offset": 1068,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "InputPitchScale",
+          "offset": 1072,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "InputRollScale",
+          "offset": 1076,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "bShowMouseCursor",
+          "offset": 1080,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableClickEvents",
+          "offset": 1080,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableTouchEvents",
+          "offset": 1080,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableMouseOverEvents",
+          "offset": 1080,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableTouchOverEvents",
+          "offset": 1080,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bForceFeedbackEnabled",
+          "offset": 1080,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "ForceFeedbackScale",
+          "offset": 1084,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ClickEventKeys",
+          "offset": 1088,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "DefaultMouseCursor",
+          "offset": 1104,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "CurrentMouseCursor",
+          "offset": 1105,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "DefaultClickTraceChannel",
+          "offset": 1106,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "CurrentClickTraceChannel",
+          "offset": 1107,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "HitResultTraceDistance",
+          "offset": 1108,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "SeamlessTravelCount",
+          "offset": 1112,
+          "element_size": 2,
+          "array_dim": 1,
+          "kind": "UInt16Property"
+        },
+        {
+          "name": "LastCompletedSeamlessTravelCount",
+          "offset": 1114,
+          "element_size": 2,
+          "array_dim": 1,
+          "kind": "UInt16Property"
+        },
+        {
+          "name": "InactiveStateInputComponent",
+          "offset": 1232,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "bShouldPerformFullTickWhenPaused",
+          "offset": 1240,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "CurrentTouchInterface",
+          "offset": 1264,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "SpectatorPawn",
+          "offset": 1352,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "bIsLocalPlayerController",
+          "offset": 1364,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "SpawnLocation",
+          "offset": 1368,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        }
+      ]
+    },
+    "PlayerCameraManager": {
+      "properties_size": 10160,
+      "super": "Actor",
+      "properties": [
+        {
+          "name": "PCOwner",
+          "offset": 544,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "TransformComponent",
+          "offset": 552,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultFOV",
+          "offset": 568,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "DefaultOrthoWidth",
+          "offset": 576,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "DefaultAspectRatio",
+          "offset": 584,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "CameraCache",
+          "offset": 656,
+          "element_size": 1520,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LastFrameCameraCache",
+          "offset": 2176,
+          "element_size": 1520,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ViewTarget",
+          "offset": 3696,
+          "element_size": 1536,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "PendingViewTarget",
+          "offset": 5232,
+          "element_size": 1536,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "CameraCachePrivate",
+          "offset": 6816,
+          "element_size": 1520,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LastFrameCameraCachePrivate",
+          "offset": 8336,
+          "element_size": 1520,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ModifierList",
+          "offset": 9856,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "DefaultModifiers",
+          "offset": 9872,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "FreeCamDistance",
+          "offset": 9888,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "FreeCamOffset",
+          "offset": 9892,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ViewTargetOffset",
+          "offset": 9904,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "OnAudioFadeChangeEvent",
+          "offset": 9920,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        {
+          "name": "CameraLensEffects",
+          "offset": 9952,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "CachedCameraShakeMod",
+          "offset": 9968,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AnimInstPool",
+          "offset": 9976,
+          "element_size": 8,
+          "array_dim": 8,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PostProcessBlendCache",
+          "offset": 10040,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ActiveAnims",
+          "offset": 10072,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "FreeAnims",
+          "offset": 10088,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "AnimCameraActor",
+          "offset": 10104,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "bIsOrthographic",
+          "offset": 10112,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bDefaultConstrainAspectRatio",
+          "offset": 10112,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bClientSimulatingViewTarget",
+          "offset": 10112,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseClientSideCameraUpdates",
+          "offset": 10112,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bGameCameraCutThisFrame",
+          "offset": 10113,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "ViewPitchMin",
+          "offset": 10116,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ViewPitchMax",
+          "offset": 10120,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ViewYawMin",
+          "offset": 10124,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ViewYawMax",
+          "offset": 10128,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ViewRollMin",
+          "offset": 10132,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ViewRollMax",
+          "offset": 10136,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ServerUpdateCameraTimeout",
+          "offset": 10144,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        }
+      ]
+    },
+    "PlayerState": {
+      "properties_size": 800,
+      "super": "Info",
+      "properties": [
+        {
+          "name": "Score",
+          "offset": 544,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PlayerId",
+          "offset": 548,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "Ping",
+          "offset": 552,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "bShouldUpdateReplicatedPing",
+          "offset": 554,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bIsSpectator",
+          "offset": 554,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bOnlySpectator",
+          "offset": 554,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bIsABot",
+          "offset": 554,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bIsInactive",
+          "offset": 554,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bFromPreviousLevel",
+          "offset": 554,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "StartTime",
+          "offset": 556,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "EngineMessageClass",
+          "offset": 560,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "SavedNetworkAddress",
+          "offset": 576,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "UniqueId",
+          "offset": 592,
+          "element_size": 40,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "PawnPrivate",
+          "offset": 640,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PlayerNamePrivate",
+          "offset": 768,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        }
+      ]
+    },
+    "SceneComponent": {
+      "properties_size": 512,
+      "super": "ActorComponent",
+      "properties": [
+        {
+          "name": "PhysicsVolume",
+          "offset": 184,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "WeakObjectProperty"
+        },
+        {
+          "name": "AttachParent",
+          "offset": 192,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AttachSocketName",
+          "offset": 200,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "NameProperty"
+        },
+        {
+          "name": "AttachChildren",
+          "offset": 208,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ClientAttachedChildren",
+          "offset": 224,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "RelativeLocation",
+          "offset": 284,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "RelativeRotation",
+          "offset": 296,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "RelativeScale3D",
+          "offset": 308,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ComponentVelocity",
+          "offset": 320,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "bComponentToWorldUpdated",
+          "offset": 332,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAbsoluteLocation",
+          "offset": 332,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAbsoluteRotation",
+          "offset": 332,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAbsoluteScale",
+          "offset": 332,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bVisible",
+          "offset": 332,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bShouldBeAttached",
+          "offset": 332,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bShouldSnapLocationWhenAttached",
+          "offset": 332,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bShouldSnapRotationWhenAttached",
+          "offset": 333,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bShouldUpdatePhysicsVolume",
+          "offset": 333,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bHiddenInGame",
+          "offset": 333,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bBoundsChangeTriggersStreamingDataRebuild",
+          "offset": 333,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseAttachParentBound",
+          "offset": 333,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "Mobility",
+          "offset": 335,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "DetailMode",
+          "offset": 336,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "PhysicsVolumeChangedDelegate",
+          "offset": 337,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        }
+      ]
+    },
+    "SkeletalMeshComponent": {
+      "properties_size": 3792,
+      "super": "SkinnedMeshComponent",
+      "properties": [
+        {
+          "name": "AnimBlueprintGeneratedClass",
+          "offset": 1680,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "AnimClass",
+          "offset": 1688,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "AnimScriptInstance",
+          "offset": 1696,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PostProcessAnimInstance",
+          "offset": 1704,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AnimationData",
+          "offset": 1712,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "RootBoneTranslation",
+          "offset": 1752,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LineCheckBoundsScale",
+          "offset": 1764,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LinkedInstances",
+          "offset": 1824,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "CachedBoneSpaceTransforms",
+          "offset": 1840,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "CachedComponentSpaceTransforms",
+          "offset": 1856,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "GlobalAnimRateScale",
+          "offset": 2208,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "KinematicBonesUpdateType",
+          "offset": 2212,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "PhysicsTransformUpdateMode",
+          "offset": 2213,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "AnimationMode",
+          "offset": 2215,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "bDisablePostProcessBlueprint",
+          "offset": 2217,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUpdateOverlapsOnAnimationFinalize",
+          "offset": 2217,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bHasValidBodies",
+          "offset": 2217,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bBlendPhysics",
+          "offset": 2217,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnablePhysicsOnDedicatedServer",
+          "offset": 2217,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUpdateJointsFromAnimation",
+          "offset": 2217,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bDisableClothSimulation",
+          "offset": 2218,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bDisableRigidBodyAnimNode",
+          "offset": 2224,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAllowAnimCurveEvaluation",
+          "offset": 2224,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bDisableAnimCurves",
+          "offset": 2224,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bCollideWithEnvironment",
+          "offset": 2224,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bCollideWithAttachedChildren",
+          "offset": 2225,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bLocalSpaceSimulation",
+          "offset": 2225,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bResetAfterTeleport",
+          "offset": 2225,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bDeferKinematicBoneUpdate",
+          "offset": 2225,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bNoSkeletonUpdate",
+          "offset": 2225,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bPauseAnims",
+          "offset": 2225,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseRefPoseOnInitAnim",
+          "offset": 2225,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnablePerPolyCollision",
+          "offset": 2226,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bForceRefpose",
+          "offset": 2226,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bOnlyAllowAutonomousTickPose",
+          "offset": 2226,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bIsAutonomousTickPose",
+          "offset": 2226,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bOldForceRefPose",
+          "offset": 2226,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bShowPrePhysBones",
+          "offset": 2226,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bRequiredBonesUpToDate",
+          "offset": 2226,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAnimTreeInitialised",
+          "offset": 2226,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bIncludeComponentLocationIntoBounds",
+          "offset": 2227,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableLineCheckWithBounds",
+          "offset": 2227,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseBendingElements",
+          "offset": 2227,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseTetrahedralConstraints",
+          "offset": 2227,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseThinShellVolumeConstraints",
+          "offset": 2227,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseSelfCollisions",
+          "offset": 2227,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseContinuousCollisionDetection",
+          "offset": 2227,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bPropagateCurvesToSlaves",
+          "offset": 2227,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bSkipKinematicUpdateWhenInterpolating",
+          "offset": 2228,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bSkipBoundsUpdateWhenInterpolating",
+          "offset": 2228,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bNeedsQueuedAnimEventsDispatched",
+          "offset": 2228,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "CachedAnimCurveUidVersion",
+          "offset": 2230,
+          "element_size": 2,
+          "array_dim": 1,
+          "kind": "UInt16Property"
+        },
+        {
+          "name": "MassMode",
+          "offset": 2232,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "EnumProperty"
+        },
+        {
+          "name": "UniformMass",
+          "offset": 2236,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "TotalMass",
+          "offset": 2240,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Density",
+          "offset": 2244,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MinPerParticleMass",
+          "offset": 2248,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ClothBlendWeight",
+          "offset": 2252,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "EdgeStiffness",
+          "offset": 2256,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BendingStiffness",
+          "offset": 2260,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "AreaStiffness",
+          "offset": 2264,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "VolumeStiffness",
+          "offset": 2268,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "StrainLimitingStiffness",
+          "offset": 2272,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ShapeTargetStiffness",
+          "offset": 2276,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "bWaitForParallelClothTask",
+          "offset": 2280,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "DisallowedAnimCurves",
+          "offset": 2288,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "BodySetup",
+          "offset": 2304,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "OnConstraintBroken",
+          "offset": 2320,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        {
+          "name": "ClothingSimulationFactory",
+          "offset": 2336,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "TeleportDistanceThreshold",
+          "offset": 2552,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "TeleportRotationThreshold",
+          "offset": 2556,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "LastPoseTickFrame",
+          "offset": 2568,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "ClothingInteractor",
+          "offset": 2656,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "OnAnimInitialized",
+          "offset": 2864,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "MulticastInlineDelegateProperty"
+        }
+      ]
+    },
+    "CharacterMovementComponent": {
+      "properties_size": 2816,
+      "super": "PawnMovementComponent",
+      "properties": [
+        {
+          "name": "CharacterOwner",
+          "offset": 328,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "GravityScale",
+          "offset": 336,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxStepHeight",
+          "offset": 340,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "JumpZVelocity",
+          "offset": 344,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "JumpOffJumpZFactor",
+          "offset": 348,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "WalkableFloorAngle",
+          "offset": 352,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "WalkableFloorZ",
+          "offset": 356,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MovementMode",
+          "offset": 360,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "CustomMovementMode",
+          "offset": 361,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "NetworkSmoothingMode",
+          "offset": 362,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "EnumProperty"
+        },
+        {
+          "name": "GroundFriction",
+          "offset": 364,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxWalkSpeed",
+          "offset": 396,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxWalkSpeedCrouched",
+          "offset": 400,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxSwimSpeed",
+          "offset": 404,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxFlySpeed",
+          "offset": 408,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxCustomMovementSpeed",
+          "offset": 412,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxAcceleration",
+          "offset": 416,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MinAnalogWalkSpeed",
+          "offset": 420,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BrakingFrictionFactor",
+          "offset": 424,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BrakingFriction",
+          "offset": 428,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BrakingSubStepTime",
+          "offset": 432,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BrakingDecelerationWalking",
+          "offset": 436,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BrakingDecelerationFalling",
+          "offset": 440,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BrakingDecelerationSwimming",
+          "offset": 444,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BrakingDecelerationFlying",
+          "offset": 448,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "AirControl",
+          "offset": 452,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "AirControlBoostMultiplier",
+          "offset": 456,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "AirControlBoostVelocityThreshold",
+          "offset": 460,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "FallingLateralFriction",
+          "offset": 464,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "CrouchedHalfHeight",
+          "offset": 468,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Buoyancy",
+          "offset": 472,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PerchRadiusThreshold",
+          "offset": 476,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PerchAdditionalHeight",
+          "offset": 480,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "RotationRate",
+          "offset": 484,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "bUseSeparateBrakingFriction",
+          "offset": 496,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bApplyGravityWhileJumping",
+          "offset": 496,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseControllerDesiredRotation",
+          "offset": 496,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bOrientRotationToMovement",
+          "offset": 496,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bSweepWhileNavWalking",
+          "offset": 496,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bMovementInProgress",
+          "offset": 496,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableScopedMovementUpdates",
+          "offset": 496,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableServerDualMoveScopedMovementUpdates",
+          "offset": 497,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bForceMaxAccel",
+          "offset": 497,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bRunPhysicsWithNoController",
+          "offset": 497,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bForceNextFloorCheck",
+          "offset": 497,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bShrinkProxyCapsule",
+          "offset": 497,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bCanWalkOffLedges",
+          "offset": 497,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bCanWalkOffLedgesWhenCrouching",
+          "offset": 497,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bNetworkSkipProxyPredictionOnNetUpdate",
+          "offset": 498,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bNetworkAlwaysReplicateTransformUpdateTimestamp",
+          "offset": 498,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bDeferUpdateMoveComponent",
+          "offset": 498,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnablePhysicsInteraction",
+          "offset": 498,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bTouchForceScaledToMass",
+          "offset": 498,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bPushForceScaledToMass",
+          "offset": 498,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bPushForceUsingZOffset",
+          "offset": 498,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bScalePushForceToVelocity",
+          "offset": 499,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "DeferredUpdatedMoveComponent",
+          "offset": 504,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "MaxOutOfWaterStepHeight",
+          "offset": 512,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "OutofWaterZ",
+          "offset": 516,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Mass",
+          "offset": 520,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "StandingDownwardForceScale",
+          "offset": 524,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "InitialPushForceFactor",
+          "offset": 528,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PushForceFactor",
+          "offset": 532,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PushForcePointZOffsetFactor",
+          "offset": 536,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "TouchForceFactor",
+          "offset": 540,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MinTouchForce",
+          "offset": 544,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxTouchForce",
+          "offset": 548,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "RepulsionForce",
+          "offset": 552,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Acceleration",
+          "offset": 556,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LastUpdateRotation",
+          "offset": 576,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LastUpdateLocation",
+          "offset": 592,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LastUpdateVelocity",
+          "offset": 604,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ServerLastTransformUpdateTimeStamp",
+          "offset": 616,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ServerLastClientGoodMoveAckTime",
+          "offset": 620,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ServerLastClientAdjustmentTime",
+          "offset": 624,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PendingImpulseToApply",
+          "offset": 628,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "PendingForceToApply",
+          "offset": 640,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "AnalogInputModifier",
+          "offset": 652,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxSimulationTimeStep",
+          "offset": 668,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxSimulationIterations",
+          "offset": 672,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "MaxJumpApexAttemptsPerSimulation",
+          "offset": 676,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "MaxDepenetrationWithGeometry",
+          "offset": 680,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxDepenetrationWithGeometryAsProxy",
+          "offset": 684,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxDepenetrationWithPawn",
+          "offset": 688,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxDepenetrationWithPawnAsProxy",
+          "offset": 692,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetworkSimulatedSmoothLocationTime",
+          "offset": 696,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetworkSimulatedSmoothRotationTime",
+          "offset": 700,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ListenServerNetworkSimulatedSmoothLocationTime",
+          "offset": 704,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ListenServerNetworkSimulatedSmoothRotationTime",
+          "offset": 708,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetProxyShrinkRadius",
+          "offset": 712,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetProxyShrinkHalfHeight",
+          "offset": 716,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetworkMaxSmoothUpdateDistance",
+          "offset": 720,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetworkNoSmoothUpdateDistance",
+          "offset": 724,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetworkMinTimeBetweenClientAckGoodMoves",
+          "offset": 728,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetworkMinTimeBetweenClientAdjustments",
+          "offset": 732,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetworkMinTimeBetweenClientAdjustmentsLargeCorrection",
+          "offset": 736,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetworkLargeClientCorrectionDistance",
+          "offset": 740,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "LedgeCheckThreshold",
+          "offset": 744,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "JumpOutOfWaterPitch",
+          "offset": 748,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "CurrentFloor",
+          "offset": 752,
+          "element_size": 152,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "DefaultLandMovementMode",
+          "offset": 904,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "DefaultWaterMovementMode",
+          "offset": 905,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "GroundMovementMode",
+          "offset": 906,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "bMaintainHorizontalGroundVelocity",
+          "offset": 907,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bImpartBaseVelocityX",
+          "offset": 907,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bImpartBaseVelocityY",
+          "offset": 907,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bImpartBaseVelocityZ",
+          "offset": 907,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bImpartBaseAngularVelocity",
+          "offset": 907,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bJustTeleported",
+          "offset": 907,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bNetworkUpdateReceived",
+          "offset": 907,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bNetworkMovementModeChanged",
+          "offset": 907,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bIgnoreClientMovementErrorChecksAndCorrection",
+          "offset": 908,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bServerAcceptClientAuthoritativePosition",
+          "offset": 908,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bNotifyApex",
+          "offset": 908,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bCheatFlying",
+          "offset": 908,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bWantsToCrouch",
+          "offset": 908,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bCrouchMaintainsBaseLocation",
+          "offset": 908,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bIgnoreBaseRotation",
+          "offset": 908,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bFastAttachedMove",
+          "offset": 908,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAlwaysCheckFloor",
+          "offset": 909,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseFlatBaseForFloorChecks",
+          "offset": 909,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bPerformingJumpOff",
+          "offset": 909,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bWantsToLeaveNavWalking",
+          "offset": 909,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseRVOAvoidance",
+          "offset": 909,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bRequestedMoveUseAcceleration",
+          "offset": 909,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bWasSimulatingRootMotion",
+          "offset": 909,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAllowPhysicsRotationDuringAnimRootMotion",
+          "offset": 910,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bHasRequestedVelocity",
+          "offset": 910,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bRequestedMoveWithMaxSpeed",
+          "offset": 910,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bWasAvoidanceUpdated",
+          "offset": 910,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bProjectNavMeshWalking",
+          "offset": 910,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bProjectNavMeshOnBothWorldChannels",
+          "offset": 910,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "AvoidanceConsiderationRadius",
+          "offset": 928,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "RequestedVelocity",
+          "offset": 932,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "AvoidanceUID",
+          "offset": 944,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "AvoidanceGroup",
+          "offset": 948,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "GroupsToAvoid",
+          "offset": 952,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "GroupsToIgnore",
+          "offset": 956,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "AvoidanceWeight",
+          "offset": 960,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PendingLaunchVelocity",
+          "offset": 964,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "NavMeshProjectionInterval",
+          "offset": 1140,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NavMeshProjectionTimer",
+          "offset": 1144,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NavMeshProjectionInterpSpeed",
+          "offset": 1148,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NavMeshProjectionHeightScaleUp",
+          "offset": 1152,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NavMeshProjectionHeightScaleDown",
+          "offset": 1156,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NavWalkingFloorDistTolerance",
+          "offset": 1160,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PostPhysicsTickFunction",
+          "offset": 1168,
+          "element_size": 48,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "MinTimeBetweenTimeStampResets",
+          "offset": 1240,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "CurrentRootMotion",
+          "offset": 2440,
+          "element_size": 56,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ServerCorrectionRootMotion",
+          "offset": 2496,
+          "element_size": 56,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "RootMotionParams",
+          "offset": 2704,
+          "element_size": 64,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "AnimRootMotionVelocity",
+          "offset": 2768,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        }
+      ]
+    },
+    "World": {
+      "properties_size": 1928,
+      "super": "Object",
+      "properties": [
+        {
+          "name": "PersistentLevel",
+          "offset": 48,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "NetDriver",
+          "offset": 56,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "LineBatcher",
+          "offset": 64,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PersistentLineBatcher",
+          "offset": 72,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ForegroundLineBatcher",
+          "offset": 80,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "NetworkManager",
+          "offset": 88,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PhysicsCollisionHandler",
+          "offset": 96,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ExtraReferencedObjects",
+          "offset": 104,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "PerModuleDataObjects",
+          "offset": 120,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "StreamingLevels",
+          "offset": 136,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "StreamingLevelsToConsider",
+          "offset": 152,
+          "element_size": 40,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "StreamingLevelsPrefix",
+          "offset": 192,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "CurrentLevelPendingVisibility",
+          "offset": 208,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "CurrentLevelPendingInvisibility",
+          "offset": 216,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DemoNetDriver",
+          "offset": 224,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "MyParticleEventManager",
+          "offset": 232,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultPhysicsVolume",
+          "offset": 240,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "bAreConstraintsDirty",
+          "offset": 270,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "NavigationSystem",
+          "offset": 272,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AuthorityGameMode",
+          "offset": 280,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "GameState",
+          "offset": 288,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AISystem",
+          "offset": 296,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AvoidanceManager",
+          "offset": 304,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Levels",
+          "offset": 312,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "LevelCollections",
+          "offset": 328,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "OwningGameInstance",
+          "offset": 384,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ParameterCollectionInstances",
+          "offset": 392,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "CanvasForRenderingToTarget",
+          "offset": 408,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "CanvasForDrawMaterialToRenderTarget",
+          "offset": 416,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ComponentsThatNeedPreEndOfFrameSync",
+          "offset": 504,
+          "element_size": 80,
+          "array_dim": 1,
+          "kind": "SetProperty"
+        },
+        {
+          "name": "ComponentsThatNeedEndOfFrameUpdate",
+          "offset": 584,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ComponentsThatNeedEndOfFrameUpdate_OnGameThread",
+          "offset": 600,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "WorldComposition",
+          "offset": 1496,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PSCPool",
+          "offset": 1640,
+          "element_size": 88,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        }
+      ]
+    },
+    "Level": {
+      "properties_size": 664,
+      "super": "Object",
+      "properties": [
+        {
+          "name": "OwningWorld",
+          "offset": 184,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Model",
+          "offset": 192,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ModelComponents",
+          "offset": 200,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ActorCluster",
+          "offset": 216,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "NumTextureStreamingUnbuiltComponents",
+          "offset": 224,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "NumTextureStreamingDirtyResources",
+          "offset": 228,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "LevelScriptActor",
+          "offset": 232,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "NavListStart",
+          "offset": 240,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "NavListEnd",
+          "offset": 248,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "NavDataChunks",
+          "offset": 256,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "LightmapTotalSize",
+          "offset": 272,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ShadowmapTotalSize",
+          "offset": 276,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "StaticNavigableGeometry",
+          "offset": 280,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "StreamingTextureGuids",
+          "offset": 296,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "LevelBuildDataId",
+          "offset": 464,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "MapBuildData",
+          "offset": 480,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "LightBuildLevelOffset",
+          "offset": 488,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "bIsLightingScenario",
+          "offset": 500,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bTextureStreamingRotationChanged",
+          "offset": 500,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bStaticComponentsRegisteredInStreamingManager",
+          "offset": 500,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bIsVisible",
+          "offset": 500,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "WorldSettings",
+          "offset": 600,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AssetUserData",
+          "offset": 616,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "DestroyedReplicatedStaticActors",
+          "offset": 648,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        }
+      ]
+    },
+    "GameInstance": {
+      "properties_size": 424,
+      "super": "Object",
+      "properties": [
+        {
+          "name": "LocalPlayers",
+          "offset": 56,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "OnlineSession",
+          "offset": 72,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ReferencedObjects",
+          "offset": 80,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "OnPawnControllerChangedDelegates",
+          "offset": 120,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "MulticastInlineDelegateProperty"
+        }
+      ]
+    },
+    "LocalPlayer": {
+      "properties_size": 600,
+      "super": "Player",
+      "properties": [
+        {
+          "name": "ViewportClient",
+          "offset": 112,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AspectRatioAxisConstraint",
+          "offset": 148,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "PendingLevelPlayerControllerClass",
+          "offset": 152,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "bSentSplitJoin",
+          "offset": 160,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "ControllerId",
+          "offset": 184,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    "Player": {
+      "properties_size": 72,
+      "super": "Object",
+      "properties": [
+        {
+          "name": "PlayerController",
+          "offset": 48,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "CurrentNetSpeed",
+          "offset": 56,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "ConfiguredInternetSpeed",
+          "offset": 60,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "ConfiguredLanSpeed",
+          "offset": 64,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    "Engine": {
+      "properties_size": 3552,
+      "super": "Object",
+      "properties": [
+        {
+          "name": "TinyFont",
+          "offset": 48,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "TinyFontName",
+          "offset": 56,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "SmallFont",
+          "offset": 80,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "SmallFontName",
+          "offset": 88,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "MediumFont",
+          "offset": 112,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "MediumFontName",
+          "offset": 120,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LargeFont",
+          "offset": 144,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "LargeFontName",
+          "offset": 152,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "SubtitleFont",
+          "offset": 176,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "SubtitleFontName",
+          "offset": 184,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "AdditionalFonts",
+          "offset": 208,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "AdditionalFontNames",
+          "offset": 224,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ConsoleClass",
+          "offset": 240,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "ConsoleClassName",
+          "offset": 248,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "GameViewportClientClass",
+          "offset": 272,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "GameViewportClientClassName",
+          "offset": 280,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LocalPlayerClass",
+          "offset": 304,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "LocalPlayerClassName",
+          "offset": 312,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "WorldSettingsClass",
+          "offset": 336,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "WorldSettingsClassName",
+          "offset": 344,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "NavigationSystemClassName",
+          "offset": 368,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "NavigationSystemClass",
+          "offset": 392,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "NavigationSystemConfigClassName",
+          "offset": 400,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "NavigationSystemConfigClass",
+          "offset": 424,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "AvoidanceManagerClassName",
+          "offset": 432,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "AvoidanceManagerClass",
+          "offset": 456,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "AIControllerClassName",
+          "offset": 464,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "PhysicsCollisionHandlerClass",
+          "offset": 488,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "PhysicsCollisionHandlerClassName",
+          "offset": 496,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "GameUserSettingsClassName",
+          "offset": 520,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "GameUserSettingsClass",
+          "offset": 544,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "GameUserSettings",
+          "offset": 552,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "LevelScriptActorClass",
+          "offset": 560,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ClassProperty"
+        },
+        {
+          "name": "LevelScriptActorClassName",
+          "offset": 568,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "DefaultBlueprintBaseClassName",
+          "offset": 592,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "GameSingletonClassName",
+          "offset": 616,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "GameSingleton",
+          "offset": 640,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AssetManagerClassName",
+          "offset": 648,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "AssetManager",
+          "offset": 672,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultTexture",
+          "offset": 680,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultTextureName",
+          "offset": 688,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "DefaultDiffuseTexture",
+          "offset": 712,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultDiffuseTextureName",
+          "offset": 720,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "DefaultBSPVertexTexture",
+          "offset": 744,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultBSPVertexTextureName",
+          "offset": 752,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "HighFrequencyNoiseTexture",
+          "offset": 776,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "HighFrequencyNoiseTextureName",
+          "offset": 784,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "DefaultBokehTexture",
+          "offset": 808,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultBokehTextureName",
+          "offset": 816,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "DefaultBloomKernelTexture",
+          "offset": 840,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultBloomKernelTextureName",
+          "offset": 848,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "WireframeMaterial",
+          "offset": 872,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "WireframeMaterialName",
+          "offset": 880,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "DebugMeshMaterial",
+          "offset": 896,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DebugMeshMaterialName",
+          "offset": 904,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "EmissiveMeshMaterial",
+          "offset": 928,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "EmissiveMeshMaterialName",
+          "offset": 936,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LevelColorationLitMaterial",
+          "offset": 960,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "LevelColorationLitMaterialName",
+          "offset": 968,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "LevelColorationUnlitMaterial",
+          "offset": 984,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "LevelColorationUnlitMaterialName",
+          "offset": 992,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "LightingTexelDensityMaterial",
+          "offset": 1008,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "LightingTexelDensityName",
+          "offset": 1016,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "ShadedLevelColorationLitMaterial",
+          "offset": 1032,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ShadedLevelColorationLitMaterialName",
+          "offset": 1040,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "ShadedLevelColorationUnlitMaterial",
+          "offset": 1056,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ShadedLevelColorationUnlitMaterialName",
+          "offset": 1064,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "RemoveSurfaceMaterial",
+          "offset": 1080,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "RemoveSurfaceMaterialName",
+          "offset": 1088,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "VertexColorMaterial",
+          "offset": 1112,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "VertexColorMaterialName",
+          "offset": 1120,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "VertexColorViewModeMaterial_ColorOnly",
+          "offset": 1136,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "VertexColorViewModeMaterialName_ColorOnly",
+          "offset": 1144,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "VertexColorViewModeMaterial_AlphaAsColor",
+          "offset": 1160,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "VertexColorViewModeMaterialName_AlphaAsColor",
+          "offset": 1168,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "VertexColorViewModeMaterial_RedOnly",
+          "offset": 1184,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "VertexColorViewModeMaterialName_RedOnly",
+          "offset": 1192,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "VertexColorViewModeMaterial_GreenOnly",
+          "offset": 1208,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "VertexColorViewModeMaterialName_GreenOnly",
+          "offset": 1216,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "VertexColorViewModeMaterial_BlueOnly",
+          "offset": 1232,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "VertexColorViewModeMaterialName_BlueOnly",
+          "offset": 1240,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "DebugEditorMaterialName",
+          "offset": 1256,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ConstraintLimitMaterial",
+          "offset": 1280,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ConstraintLimitMaterialX",
+          "offset": 1288,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ConstraintLimitMaterialXAxis",
+          "offset": 1296,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ConstraintLimitMaterialY",
+          "offset": 1304,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ConstraintLimitMaterialYAxis",
+          "offset": 1312,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ConstraintLimitMaterialZ",
+          "offset": 1320,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ConstraintLimitMaterialZAxis",
+          "offset": 1328,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ConstraintLimitMaterialPrismatic",
+          "offset": 1336,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "InvalidLightmapSettingsMaterial",
+          "offset": 1344,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "InvalidLightmapSettingsMaterialName",
+          "offset": 1352,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "PreviewShadowsIndicatorMaterial",
+          "offset": 1376,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PreviewShadowsIndicatorMaterialName",
+          "offset": 1384,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ArrowMaterial",
+          "offset": 1408,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ArrowMaterialYellow",
+          "offset": 1416,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ArrowMaterialName",
+          "offset": 1424,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LightingOnlyBrightness",
+          "offset": 1448,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ShaderComplexityColors",
+          "offset": 1464,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "QuadComplexityColors",
+          "offset": 1480,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "LightComplexityColors",
+          "offset": 1496,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "StationaryLightOverlapColors",
+          "offset": 1512,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "LODColorationColors",
+          "offset": 1528,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "HLODColorationColors",
+          "offset": 1544,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "StreamingAccuracyColors",
+          "offset": 1560,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "MaxPixelShaderAdditiveComplexityCount",
+          "offset": 1576,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxES3PixelShaderAdditiveComplexityCount",
+          "offset": 1580,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MinLightMapDensity",
+          "offset": 1584,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "IdealLightMapDensity",
+          "offset": 1588,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxLightMapDensity",
+          "offset": 1592,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "bRenderLightMapDensityGrayscale",
+          "offset": 1596,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "RenderLightMapDensityGrayscaleScale",
+          "offset": 1600,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "RenderLightMapDensityColorScale",
+          "offset": 1604,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "LightMapDensityVertexMappedColor",
+          "offset": 1608,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LightMapDensitySelectedColor",
+          "offset": 1624,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "StatColorMappings",
+          "offset": 1640,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "DefaultPhysMaterial",
+          "offset": 1656,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultPhysMaterialName",
+          "offset": 1664,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ActiveGameNameRedirects",
+          "offset": 1688,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ActiveClassRedirects",
+          "offset": 1704,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ActivePluginRedirects",
+          "offset": 1720,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ActiveStructRedirects",
+          "offset": 1736,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "PreIntegratedSkinBRDFTexture",
+          "offset": 1752,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PreIntegratedSkinBRDFTextureName",
+          "offset": 1760,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "BlueNoiseTexture",
+          "offset": 1784,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "BlueNoiseTextureName",
+          "offset": 1792,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "MiniFontTexture",
+          "offset": 1816,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "MiniFontTextureName",
+          "offset": 1824,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "WeightMapPlaceholderTexture",
+          "offset": 1848,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "WeightMapPlaceholderTextureName",
+          "offset": 1856,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "LightMapDensityTexture",
+          "offset": 1880,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "LightMapDensityTextureName",
+          "offset": 1888,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "GameViewport",
+          "offset": 1920,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DeferredCommands",
+          "offset": 1928,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "NearClipPlane",
+          "offset": 1944,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "bSubtitlesEnabled",
+          "offset": 1948,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bSubtitlesForcedOff",
+          "offset": 1948,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "MaximumLoopIterationCount",
+          "offset": 1952,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "bCanBlueprintsTickByDefault",
+          "offset": 1956,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bOptimizeAnimBlueprintMemberVariableAccess",
+          "offset": 1956,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bAllowMultiThreadedAnimationUpdate",
+          "offset": 1956,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableEditorPSysRealtimeLOD",
+          "offset": 1956,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bSmoothFrameRate",
+          "offset": 1956,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bUseFixedFrameRate",
+          "offset": 1956,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "FixedFrameRate",
+          "offset": 1960,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "SmoothedFrameRateRange",
+          "offset": 1964,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "CustomTimeStep",
+          "offset": 1984,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "CustomTimeStepClassName",
+          "offset": 2024,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "TimecodeProvider",
+          "offset": 2048,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "TimecodeProviderClassName",
+          "offset": 2088,
+          "element_size": 24,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "bGenerateDefaultTimecode",
+          "offset": 2112,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "GenerateDefaultTimecodeFrameRate",
+          "offset": 2116,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "GenerateDefaultTimecodeFrameDelay",
+          "offset": 2124,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "bCheckForMultiplePawnsSpawnedInAFrame",
+          "offset": 2128,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "NumPawnsAllowedToBeSpawnedInAFrame",
+          "offset": 2132,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "bShouldGenerateLowQualityLightmaps",
+          "offset": 2136,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "C_WorldBox",
+          "offset": 2140,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_BrushWire",
+          "offset": 2144,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_AddWire",
+          "offset": 2148,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_SubtractWire",
+          "offset": 2152,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_SemiSolidWire",
+          "offset": 2156,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_NonSolidWire",
+          "offset": 2160,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_WireBackground",
+          "offset": 2164,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_ScaleBoxHi",
+          "offset": 2168,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_VolumeCollision",
+          "offset": 2172,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_BSPCollision",
+          "offset": 2176,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_OrthoBackground",
+          "offset": 2180,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_Volume",
+          "offset": 2184,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "C_BrushShape",
+          "offset": 2188,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "StreamingDistanceFactor",
+          "offset": 2192,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "GameScreenshotSaveDirectory",
+          "offset": 2200,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "TransitionType",
+          "offset": 2216,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "EnumProperty"
+        },
+        {
+          "name": "TransitionDescription",
+          "offset": 2224,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "TransitionGameMode",
+          "offset": 2240,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "bAllowMatureLanguage",
+          "offset": 2256,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "CameraRotationThreshold",
+          "offset": 2260,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "CameraTranslationThreshold",
+          "offset": 2264,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PrimitiveProbablyVisibleTime",
+          "offset": 2268,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxOcclusionPixelsFraction",
+          "offset": 2272,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "bPauseOnLossOfFocus",
+          "offset": 2276,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "MaxParticleResize",
+          "offset": 2280,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "MaxParticleResizeWarn",
+          "offset": 2284,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "PendingDroppedNotes",
+          "offset": 2288,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "NetClientTicksPerSecond",
+          "offset": 2304,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "DisplayGamma",
+          "offset": 2308,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MinDesiredFrameRate",
+          "offset": 2312,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "DefaultSelectedMaterialColor",
+          "offset": 2316,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "SelectedMaterialColor",
+          "offset": 2332,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "SelectionOutlineColor",
+          "offset": 2348,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "SubduedSelectionOutlineColor",
+          "offset": 2364,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "SelectedMaterialColorOverride",
+          "offset": 2380,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "bIsOverridingSelectedColor",
+          "offset": 2396,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableOnScreenDebugMessages",
+          "offset": 2400,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableOnScreenDebugMessagesDisplay",
+          "offset": 2400,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bSuppressMapWarnings",
+          "offset": 2400,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bDisableAILogging",
+          "offset": 2400,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "bEnableVisualLogRecordingOnStart",
+          "offset": 2404,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "ScreenSaverInhibitorSemaphore",
+          "offset": 2408,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "bLockReadOnlyLevels",
+          "offset": 2412,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "ParticleEventManagerClassPath",
+          "offset": 2416,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "StrProperty"
+        },
+        {
+          "name": "SelectionHighlightIntensity",
+          "offset": 2432,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BSPSelectionHighlightIntensity",
+          "offset": 2436,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "SelectionHighlightIntensityBillboards",
+          "offset": 2440,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "NetDriverDefinitions",
+          "offset": 3064,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ServerActors",
+          "offset": 3080,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "RuntimeServerActors",
+          "offset": 3096,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "NetErrorLogInterval",
+          "offset": 3112,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "bStartedLoadMapMovie",
+          "offset": 3116,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "NextWorldContextHandle",
+          "offset": 3144,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    "GameViewportClient": {
+      "properties_size": 864,
+      "super": "ScriptViewportClient",
+      "properties": [
+        {
+          "name": "ViewportConsole",
+          "offset": 64,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DebugProperties",
+          "offset": 72,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "MaxSplitscreenPlayers",
+          "offset": 104,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "World",
+          "offset": 120,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "GameInstance",
+          "offset": 128,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        }
+      ]
+    },
+    "BP_PieceChar_C": {
+      "properties_size": 1861,
+      "super": "Character",
+      "properties": [
+        {
+          "name": "UberGraphFrame",
+          "offset": 1216,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "HeadHitbox",
+          "offset": 1224,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Weapon3P",
+          "offset": 1232,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Weapon",
+          "offset": 1240,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "SpringArm",
+          "offset": 1248,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "KillcamRecorder",
+          "offset": 1256,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "WalkBlockAnimation",
+          "offset": 1264,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "WalkAnimation",
+          "offset": 1272,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "FireAnimation",
+          "offset": 1280,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DeathCamPos",
+          "offset": 1288,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DeathCam",
+          "offset": 1296,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "CrackCapture",
+          "offset": 1304,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "BlockingBox",
+          "offset": 1312,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "BlockingAnimation",
+          "offset": 1320,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Joint",
+          "offset": 1328,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "GunTransform",
+          "offset": 1336,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "GunTip",
+          "offset": 1344,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "FP_Camera",
+          "offset": 1352,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Timeline_1_Block_85D8ADDF4C0654DF88472098880E8CA8",
+          "offset": 1360,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Timeline_1__Direction_85D8ADDF4C0654DF88472098880E8CA8",
+          "offset": 1364,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "Timeline",
+          "offset": 1368,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Timeline_0_Block_41A7A33047C3E00C28E0BDBEBF56AACA",
+          "offset": 1376,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Timeline_0__Direction_41A7A33047C3E00C28E0BDBEBF56AACA",
+          "offset": 1380,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "Timeline",
+          "offset": 1384,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "BoardSquare",
+          "offset": 1392,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Selected",
+          "offset": 1400,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "Black",
+          "offset": 1401,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "MaxHealth",
+          "offset": 1404,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Health",
+          "offset": 1408,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BulletSpeed",
+          "offset": 1412,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ContestedSquare",
+          "offset": 1416,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "OwningPlayer",
+          "offset": 1424,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "HitscanRange",
+          "offset": 1432,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BulletStrength",
+          "offset": 1436,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Accuracy",
+          "offset": 1440,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ShootDelay",
+          "offset": 1444,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "HitmarkerDelay",
+          "offset": 1448,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Shooting",
+          "offset": 1452,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "ShootingTimer",
+          "offset": 1456,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "PieceHUD",
+          "offset": 1464,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Dead",
+          "offset": 1472,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "RepresentedPiece",
+          "offset": 1480,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Opponents",
+          "offset": 1488,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "Chessboard",
+          "offset": 1504,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "IsAbility",
+          "offset": 1512,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "mainAbilityTimer",
+          "offset": 1516,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MainAbilityCooldown",
+          "offset": 1520,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MovementAbilityTimer",
+          "offset": 1524,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MovementAbilityCooldown",
+          "offset": 1528,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ControlVector",
+          "offset": 1532,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ShootDamage",
+          "offset": 1544,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MouseSensitivity",
+          "offset": 1548,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "blockRefreshRate",
+          "offset": 1552,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "blockCooldown",
+          "offset": 1556,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxBlockedDamage",
+          "offset": 1560,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Blocking",
+          "offset": 1564,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "BlockStart",
+          "offset": 1568,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "BlockEnd",
+          "offset": 1580,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "blockedDamage",
+          "offset": 1592,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "blockRecharging",
+          "offset": 1596,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "PrevHealth",
+          "offset": 1600,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ParentPlayerPiece",
+          "offset": 1608,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "MovementBlocked",
+          "offset": 1616,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "AbilitiesBlocked",
+          "offset": 1617,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "HealthRegenRate",
+          "offset": 1620,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "HealthRegenCooldown",
+          "offset": 1624,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "CanRegenHealth",
+          "offset": 1628,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "RegenHealthTimer",
+          "offset": 1632,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "RegenCrackTimer",
+          "offset": 1640,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "RegenCrackUpdateInterval",
+          "offset": 1644,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "WallClimbing",
+          "offset": 1648,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "ClimbSpeed",
+          "offset": 1652,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ShootSound",
+          "offset": 1656,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "MaxDamageRange",
+          "offset": 1660,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "DamageFalloffRate",
+          "offset": 1664,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MinDamage",
+          "offset": 1668,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "CurrentBlockingAnimation",
+          "offset": 1672,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "CurrentFiringAnimation",
+          "offset": 1680,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AscendingWall",
+          "offset": 1688,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "Walking",
+          "offset": 1689,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "CurrentWalkingAnimation",
+          "offset": 1696,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultWalkSpeed",
+          "offset": 1704,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "CameraLocked",
+          "offset": 1708,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "Piece Type",
+          "offset": 1709,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "Suicide",
+          "offset": 1710,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "crosshairDistance",
+          "offset": 1712,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "crosshairSize",
+          "offset": 1716,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "TrailVFX",
+          "offset": 1728,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "FireVFX",
+          "offset": 1736,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "playbackjumping",
+          "offset": 1744,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "InvertY",
+          "offset": 1745,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "chatOnCooldown",
+          "offset": 1746,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "CurrentHitmarkerTimer",
+          "offset": 1752,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "previoushitmarker",
+          "offset": 1760,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "GamepadXY",
+          "offset": 1764,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "CanHeadshot",
+          "offset": 1772,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "PieceSet",
+          "offset": 1773,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "HasAbilityCharges",
+          "offset": 1774,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "HasMovementAbilityCharges",
+          "offset": 1775,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "ShotMarkSize",
+          "offset": 1776,
+          "element_size": 12,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "Shot Mark Material",
+          "offset": 1792,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ShootIgnoreList",
+          "offset": 1800,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "ShootVolumeMultiplier",
+          "offset": 1816,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "ShootPitchMultiplier",
+          "offset": 1817,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "TimeOnCeiling",
+          "offset": 1820,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "MaxTimeOnCeiling",
+          "offset": 1824,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PredictedMainTimer",
+          "offset": 1828,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PredictedMovementTimer",
+          "offset": 1832,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ControllerSensitivity",
+          "offset": 1836,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "HitByTrainEvent",
+          "offset": 1840,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        {
+          "name": "MinSensitivity",
+          "offset": 1856,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "HasMovementAbilityIndicator",
+          "offset": 1860,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        }
+      ]
+    },
+    "BP_Player_C": {
+      "properties_size": 848,
+      "super": "Pawn",
+      "properties": [
+        {
+          "name": "UberGraphFrame",
+          "offset": 640,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "Camera",
+          "offset": 648,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DefaultSceneRoot",
+          "offset": 656,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Chessboard",
+          "offset": 664,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "SelectedPiece",
+          "offset": 672,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ValidMoves",
+          "offset": 680,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "MousedOverSquare",
+          "offset": 696,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Player1",
+          "offset": 704,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "Player1Character",
+          "offset": 712,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "EnemyMoves",
+          "offset": 720,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "PromotionTarget",
+          "offset": 736,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "IsPromoting",
+          "offset": 744,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "CacheSelectedPiece",
+          "offset": 752,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "WinScreen",
+          "offset": 760,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "DeadZone",
+          "offset": 768,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ControllerMove",
+          "offset": 772,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "ControllerMoveRate",
+          "offset": 780,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ControllerMoveTimer",
+          "offset": 784,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "DefaultControllerMoveRate",
+          "offset": 788,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "UsingController",
+          "offset": 792,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "RequestedRematch",
+          "offset": 793,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "PlayerHUD",
+          "offset": 800,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ChatEnabled",
+          "offset": 808,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "chatOnCooldown",
+          "offset": 809,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "GetGamepadXY",
+          "offset": 816,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        {
+          "name": "GamepadXY",
+          "offset": 832,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "PromotingPiece",
+          "offset": 840,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        }
+      ]
+    },
+    "BP_Piece_C": {
+      "properties_size": 682,
+      "super": "Actor",
+      "properties": [
+        {
+          "name": "UberGraphFrame",
+          "offset": 544,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "KillcamRecorder",
+          "offset": 552,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ProjectileAura",
+          "offset": 560,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Base",
+          "offset": 568,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "ThrowAura",
+          "offset": 576,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Head",
+          "offset": 584,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "StaticMesh",
+          "offset": 592,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "BoardSquare",
+          "offset": 600,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "Selected",
+          "offset": 608,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "Black",
+          "offset": 609,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "HasMoved",
+          "offset": 610,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "ProjectileHealth",
+          "offset": 612,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ContestedSquare",
+          "offset": 616,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "RepresentedChar",
+          "offset": 624,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "PieceType",
+          "offset": 632,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "IsProjectile",
+          "offset": 633,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "MaxBounceCount",
+          "offset": 636,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "BounceCount",
+          "offset": 640,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "ProjectileDamage",
+          "offset": 644,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "OwningChar",
+          "offset": 648,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "MaxProjectileHealth",
+          "offset": 656,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Height",
+          "offset": 660,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "HitTimer",
+          "offset": 664,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "SoundCooldown",
+          "offset": 672,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "throwntimestamp",
+          "offset": 676,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "PieceSet",
+          "offset": 680,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "WasPawn",
+          "offset": 681,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        }
+      ]
+    },
+    "BP_PawnChar_C": {
+      "properties_size": 1948,
+      "super": "BP_PieceChar_C",
+      "properties": [
+        {
+          "name": "UberGraphFrame",
+          "offset": 1864,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "StructProperty"
+        },
+        {
+          "name": "AllySummon",
+          "offset": 1872,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "SprintTrail",
+          "offset": 1880,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "SprintAnimation",
+          "offset": 1888,
+          "element_size": 8,
+          "array_dim": 1,
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "AllyWalkSpeed",
+          "offset": 1896,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "AllyFiringSpeed",
+          "offset": 1900,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "AllyShootDamage",
+          "offset": 1904,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Allies",
+          "offset": 1912,
+          "element_size": 16,
+          "array_dim": 1,
+          "kind": "ArrayProperty"
+        },
+        {
+          "name": "AllyMaxCount",
+          "offset": 1928,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "IntProperty"
+        },
+        {
+          "name": "AllyMaxHealth",
+          "offset": 1932,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "Sprinting",
+          "offset": 1936,
+          "element_size": 1,
+          "array_dim": 1,
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "BaseWalkSpeed",
+          "offset": 1940,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "SprintSpeed",
+          "offset": 1944,
+          "element_size": 4,
+          "array_dim": 1,
+          "kind": "FloatProperty"
+        }
+      ]
+    }
+  }
+}
